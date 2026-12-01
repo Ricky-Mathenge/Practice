@@ -1,4 +1,1 @@
-log/
-main.log
-*.logs
-bin/
+logs/
